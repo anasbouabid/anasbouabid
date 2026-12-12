@@ -1,10 +1,14 @@
 # Hi, I'm Anas 👋
 
-Full-stack developer. I build audio software, AI content pipelines and web apps, from the C++ DSP layer up to the Next.js front end.
+Senior Software Engineer and PhD candidate in Artificial Intelligence.
 
-🌐 [anasbouabid.com](https://www.anasbouabid.com)
+- **Day job:** I build back-end microservices for a large-scale e-commerce platform with Kotlin, Java and Spring Boot, along with Next.js front ends, running on AWS and GCP.
+- **Research:** my PhD at INPT is on Explainable AI for financial fraud detection.
+- **Side projects:** audio software, AI content pipelines and web apps. Everything below is personal work, built outside my job.
 
-## What I'm working on
+🌐 [anasbouabid.com](https://www.anasbouabid.com) · 💼 [LinkedIn](https://linkedin.com/in/anas-bouabid)
+
+## Personal projects
 
 - **ToneForge**: a guitar amp and effects suite for desktop and DAWs (VST3/AU). Modeled amps, cabs, dozens of pedals and NAM captures, plus *Song Tone*, which analyzes a song and builds a matching preset. Includes a tuner, looper and backing tracks. *C++ · JUCE*
 - **Reels factory**: turns a topic into a narrated vertical short (Reels / TikTok / Shorts) with scripted scenes, illustrated parallax worlds, voice-over and captions in several languages, including Moroccan Darija. *Node · FFmpeg · LLMs*
@@ -19,7 +23,13 @@ Full-stack developer. I build audio software, AI content pipelines and web apps,
 
 ## Stack
 
-`TypeScript` `React` `Next.js` `Node` `Python` `FastAPI` `C++` `JUCE` `Rust` `Tauri` `Java` `Spring Boot` `PostgreSQL` `Prisma` `Redis` `Docker` `Three.js`
+**At work:** `Java` `Kotlin` `Spring Boot` `Next.js` `Angular` `AWS` `GCP` `Terraform` `Docker` `Kubernetes` `PostgreSQL` `Jenkins` `SonarQube`
+
+**In personal projects:** `TypeScript` `React` `Next.js` `Node` `Python` `FastAPI` `C++` `JUCE` `Rust` `Tauri` `Prisma` `Redis` `Three.js` `FFmpeg`
+
+## Awards
+
+🏆 1st place in the BCG Platinion international hackathon (2022), winning the Casablanca round and then the cross-office final.
 
 ---
 
