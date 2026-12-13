@@ -6,20 +6,22 @@ Senior Software Engineer and PhD candidate in Artificial Intelligence.
 - **Research:** my PhD at INPT is on Explainable AI for financial fraud detection.
 - **Side projects:** audio software, AI content pipelines and web apps. Everything below is personal work, built outside my job.
 
-🌐 [anasbouabid.com](https://www.anasbouabid.com) · 💼 [LinkedIn](https://linkedin.com/in/anas-bouabid)
+🌐 [anasbouabid.com](https://www.anasbouabid.com) (portfolio, with screenshots of every project) · 💼 [LinkedIn](https://linkedin.com/in/anas-bouabid)
 
 ## Personal projects
 
-- **ToneForge**: a guitar amp and effects suite for desktop and DAWs (VST3/AU). Modeled amps, cabs, dozens of pedals and NAM captures, plus *Song Tone*, which analyzes a song and builds a matching preset. Includes a tuner, looper and backing tracks. *C++ · JUCE*
-- **Reels factory**: turns a topic into a narrated vertical short (Reels / TikTok / Shorts) with scripted scenes, illustrated parallax worlds, voice-over and captions in several languages, including Moroccan Darija. *Node · FFmpeg · LLMs*
-- **Leadfield**: a B2B lead finder. Pick a niche and a city to discover local businesses, score their web presence and draft outreach in EN / FR / AR. *Next.js · Postgres · SearXNG*
-- **AI Influencers**: an end-to-end pipeline for AI social accounts: research → character → content → images → voice → schedule. *Python · FastAPI · Next.js*
-- **Music Master**: a desktop player for local and YouTube audio with nightcore / slowed filters, stem separation and 1080p video export. *Tauri · Rust · React*
-- **Sanistar**: a bilingual (FR / AR RTL) storefront and order manager for sanitary and heating equipment. *Next.js · Express · Prisma · Redis*
+Each name links to its case study on [anasbouabid.com](https://www.anasbouabid.com).
+
+- [**ToneForge**](https://www.anasbouabid.com/work/toneforge): a guitar amp and effects suite for desktop and DAWs (VST3/AU). Modeled amps, cabs, dozens of pedals and NAM captures, plus *Song Tone*, which analyzes a song and builds a matching preset. Includes a tuner, looper and backing tracks. *C++ · JUCE*
+- [**Reels factory**](https://www.anasbouabid.com/work/reels-factory): turns a topic into a narrated vertical short (Reels / TikTok / Shorts) with scripted scenes, illustrated parallax worlds, voice-over and captions in several languages, including Moroccan Darija. *Node · FFmpeg · LLMs*
+- [**Leadfield**](https://www.anasbouabid.com/work/leadfield): a B2B lead finder. Pick a niche and a city to discover local businesses, score their web presence and draft outreach in EN / FR / AR. *Next.js · Postgres · SearXNG*
+- [**AI Influencers**](https://www.anasbouabid.com/work/ai-influencers): an end-to-end pipeline for AI social accounts: research → character → content → images → voice → schedule. *Python · FastAPI · Next.js*
+- [**Music Master**](https://www.anasbouabid.com/work/music-master): a desktop player for local and YouTube audio with nightcore / slowed filters, stem separation and 1080p video export. *Tauri · Rust · React*
+- [**Sanistar**](https://www.anasbouabid.com/work/sanistar): a bilingual (FR / AR RTL) storefront and order manager for sanitary and heating equipment. *Next.js · Express · Prisma · Redis*
 
 ## Research
 
-- [**Asymmetric-Utility Synthetic Fraud Data**](https://github.com/anasbouabid/aicset2026): experiments for the AICSET 2026 paper on synthetic fraud tables, covering CTGAN generation, privacy attacks and detector evasion on PaySim and IEEE-CIS.
+- [**Asymmetric-Utility Synthetic Fraud Data**](https://www.anasbouabid.com/#research): experiments for the AICSET 2026 paper on synthetic fraud tables, covering CTGAN generation, privacy attacks and detector evasion on PaySim and IEEE-CIS.
 
 ## Stack
 
