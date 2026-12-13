@@ -21,7 +21,7 @@ Each name links to its case study on [anasbouabid.com](https://www.anasbouabid.c
 
 ## Research
 
-- [**Asymmetric-Utility Synthetic Fraud Data**](https://www.anasbouabid.com/#research): experiments for the AICSET 2026 paper on synthetic fraud tables, covering CTGAN generation, privacy attacks and detector evasion on PaySim and IEEE-CIS.
+- [**Asymmetric-Utility Synthetic Fraud Data**](https://github.com/anasbouabid/aicset2026): experiments for the AICSET 2026 paper on synthetic fraud tables, covering CTGAN generation, privacy attacks and detector evasion on PaySim and IEEE-CIS. [Summary on my site](https://www.anasbouabid.com/#research).
 
 ## Stack
 
